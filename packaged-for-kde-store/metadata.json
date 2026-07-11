@@ -1,0 +1,11 @@
+{
+  "name": "Graphite-dark",
+  "license": "GPL-3.0-or-later",
+  "version": "1.0",
+  "author": "deadgirl",
+  "description": "Graphite-dark theme for KDE Plasma",
+  "website": "",
+  "source": "",
+  "type": "aurorae-theme",
+  "kde-store-category": "121"
+}
